@@ -14,7 +14,7 @@ window.app_settings = {
   context: "Space-Gold", // nom de l'étude, IDENTIQUE dans les deux applis : c'est ce qui fait que les deux applis partagent les mêmes données
   app_display_name: "Space Gold", // nom affiché sous l'icône et dans le titre de la page
   one_time_link: true,
-  installation_guide_extension: "png", // guides d'installation : images/instructions/installation_guide_iOS.png et installation_guide_Android.png
+  installation_guide_extension: "jpg", // guides d'installation : images/instructions/installation_guide_iOS.png et installation_guide_Android.png
   // ----- DEUX APPLIS (même nom, même icône, mêmes données et mêmes numéros de participants) -----
   // Appli 1 ("first") : le jeu jusqu'au jour 21, puis un écran "vous vous êtes trompé·e" (un slip, enregistré). Appli 2 ("second") : un écran d'attente jusqu'au jour 21, puis le jeu.
   app_role: "second",
